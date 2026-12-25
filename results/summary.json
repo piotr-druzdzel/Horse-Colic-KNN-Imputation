@@ -1,0 +1,925 @@
+{
+  "data": {
+    "records": 368,
+    "horses": 346,
+    "horses_with_two_records": 22,
+    "horses_analysed": 344,
+    "share_lived": 0.625,
+    "pairs_with_the_same_examination": 19,
+    "values": 6536,
+    "share_missing": 0.280906,
+    "complete_horses": 6,
+    "protein_recorded": 325,
+    "protein_in_grams_per_litre": 98,
+    "protein_raw_mean": 24.771077,
+    "protein_low_max": 13.0,
+    "protein_high_min": 36.0
+  },
+  "reflux_ph": {
+    "no reflux": {
+      "pH missing": 123.0,
+      "pH recorded": 7.0,
+      "share recorded": 0.053846
+    },
+    "not recorded": {
+      "pH missing": 124.0,
+      "pH recorded": 3.0,
+      "share recorded": 0.023622
+    },
+    "reflux": {
+      "pH missing": 34.0,
+      "pH recorded": 53.0,
+      "share recorded": 0.609195
+    }
+  },
+  "share_missing": {
+    "pulse": 0.069767,
+    "packed_cell_volume": 0.101744,
+    "capillary_refill": 0.113372,
+    "total_protein": 0.116279,
+    "mucous_membranes": 0.139535,
+    "peristalsis": 0.145349,
+    "pain": 0.180233,
+    "abdominal_distension": 0.186047,
+    "extremities": 0.186047,
+    "rectal_temperature": 0.188953,
+    "respiratory_rate": 0.194767,
+    "peripheral_pulse": 0.238372,
+    "rectal_examination": 0.357558,
+    "nasogastric_tube": 0.366279,
+    "nasogastric_reflux": 0.369186,
+    "abdomen": 0.398256,
+    "abdominal_fluid": 0.52907,
+    "abdominal_fluid_protein": 0.639535,
+    "reflux_ph": 0.81686
+  },
+  "missingness_and_outcome": {
+    "rectal_temperature": {
+      "lived, value recorded": 0.663082,
+      "lived, value missing": 0.461538,
+      "p": 0.004165,
+      "p, adjusted": 0.079144
+    },
+    "abdominal_fluid_protein": {
+      "lived, value recorded": 0.548387,
+      "lived, value missing": 0.668182,
+      "p": 0.036583,
+      "p, adjusted": 0.658499
+    },
+    "total_protein": {
+      "lived, value recorded": 0.644737,
+      "lived, value missing": 0.475,
+      "p": 0.054765,
+      "p, adjusted": 0.931001
+    },
+    "rectal_examination": {
+      "lived, value recorded": 0.660633,
+      "lived, value missing": 0.560976,
+      "p": 0.081253,
+      "p, adjusted": 1.0
+    },
+    "reflux_ph": {
+      "lived, value recorded": 0.52381,
+      "lived, value missing": 0.647687,
+      "p": 0.083582,
+      "p, adjusted": 1.0
+    },
+    "packed_cell_volume": {
+      "lived, value recorded": 0.640777,
+      "lived, value missing": 0.485714,
+      "p": 0.096281,
+      "p, adjusted": 1.0
+    },
+    "abdominal_fluid": {
+      "lived, value recorded": 0.592593,
+      "lived, value missing": 0.653846,
+      "p": 0.265286,
+      "p, adjusted": 1.0
+    },
+    "peripheral_pulse": {
+      "lived, value recorded": 0.641221,
+      "lived, value missing": 0.573171,
+      "p": 0.296425,
+      "p, adjusted": 1.0
+    },
+    "peristalsis": {
+      "lived, value recorded": 0.636054,
+      "lived, value missing": 0.56,
+      "p": 0.343932,
+      "p, adjusted": 1.0
+    },
+    "pulse": {
+      "lived, value recorded": 0.63125,
+      "lived, value missing": 0.541667,
+      "p": 0.389792,
+      "p, adjusted": 1.0
+    },
+    "abdominal_distension": {
+      "lived, value recorded": 0.635714,
+      "lived, value missing": 0.578125,
+      "p": 0.394358,
+      "p, adjusted": 1.0
+    },
+    "extremities": {
+      "lived, value recorded": 0.635714,
+      "lived, value missing": 0.578125,
+      "p": 0.394358,
+      "p, adjusted": 1.0
+    },
+    "nasogastric_reflux": {
+      "lived, value recorded": 0.612903,
+      "lived, value missing": 0.645669,
+      "p": 0.565761,
+      "p, adjusted": 1.0
+    },
+    "respiratory_rate": {
+      "lived, value recorded": 0.631769,
+      "lived, value missing": 0.597015,
+      "p": 0.673366,
+      "p, adjusted": 1.0
+    },
+    "capillary_refill": {
+      "lived, value recorded": 0.629508,
+      "lived, value missing": 0.589744,
+      "p": 0.725725,
+      "p, adjusted": 1.0
+    },
+    "mucous_membranes": {
+      "lived, value recorded": 0.628378,
+      "lived, value missing": 0.604167,
+      "p": 0.75025,
+      "p, adjusted": 1.0
+    },
+    "pain": {
+      "lived, value recorded": 0.620567,
+      "lived, value missing": 0.645161,
+      "p": 0.773176,
+      "p, adjusted": 1.0
+    },
+    "abdomen": {
+      "lived, value recorded": 0.618357,
+      "lived, value missing": 0.635036,
+      "p": 0.820197,
+      "p, adjusted": 1.0
+    },
+    "nasogastric_tube": {
+      "lived, value recorded": 0.623853,
+      "lived, value missing": 0.626984,
+      "p": 1.0,
+      "p, adjusted": 1.0
+    }
+  },
+  "gap_pattern": {
+    "roc_auc": 0.578787,
+    "p": 0.023976
+  },
+  "peripheral_pulse": {
+    "gaps": 82,
+    "recorded": 262,
+    "recorded_as_increased": 5,
+    "filled_in": {
+      "recorded": {
+        "normal": 0.530534,
+        "increased": 0.019084,
+        "reduced": 0.412214,
+        "absent": 0.038168
+      },
+      "Mean of the codes": {
+        "normal": 0.0,
+        "increased": 1.0,
+        "reduced": 0.0,
+        "absent": 0.0
+      },
+      "KNN, codes averaged": {
+        "normal": 0.280488,
+        "increased": 0.5,
+        "reduced": 0.219512,
+        "absent": 0.0
+      },
+      "KNN, neighbours vote": {
+        "normal": 0.670732,
+        "increased": 0.0,
+        "reduced": 0.329268,
+        "absent": 0.0
+      }
+    }
+  },
+  "treatments": {
+    "Mean / most frequent": {
+      "Measurements: error | score": 1.003161,
+      "Measurements: error | low": 0.950213,
+      "Measurements: error | high": 1.05666,
+      "Findings: recovered | score": 0.439275,
+      "Findings: recovered | low": 0.42238,
+      "Findings: recovered | high": 0.456039,
+      "Measurements: spread kept": 0.024393
+    },
+    "KNN, neighbours vote": {
+      "Measurements: error | score": 0.94157,
+      "Measurements: error | low": 0.889477,
+      "Measurements: error | high": 0.993628,
+      "Findings: recovered | score": 0.524436,
+      "Findings: recovered | low": 0.508536,
+      "Findings: recovered | high": 0.541402,
+      "Measurements: spread kept": 0.310377
+    },
+    "KNN, votes, measurements not scaled": {
+      "Measurements: error | score": 0.967152,
+      "Measurements: error | low": 0.91569,
+      "Measurements: error | high": 1.020109,
+      "Findings: recovered | score": 0.47051,
+      "Findings: recovered | low": 0.456772,
+      "Findings: recovered | high": 0.484463,
+      "Measurements: spread kept": 0.258447
+    },
+    "KNN, codes in clinical order averaged": {
+      "Measurements: error | score": 0.942962,
+      "Measurements: error | low": 0.889893,
+      "Measurements: error | high": 0.995008,
+      "Findings: recovered | score": 0.462099,
+      "Findings: recovered | low": 0.445916,
+      "Findings: recovered | high": 0.479404,
+      "Measurements: spread kept": 0.316364
+    },
+    "KNN, codes averaged": {
+      "Measurements: error | score": 0.940669,
+      "Measurements: error | low": 0.887395,
+      "Measurements: error | high": 0.992839,
+      "Findings: recovered | score": 0.416313,
+      "Findings: recovered | low": 0.400837,
+      "Findings: recovered | high": 0.432323,
+      "Measurements: spread kept": 0.318174
+    },
+    "Mean of the codes": {
+      "Measurements: error | score": 1.003161,
+      "Measurements: error | low": 0.950213,
+      "Measurements: error | high": 1.05666,
+      "Findings: recovered | score": 0.307412,
+      "Findings: recovered | low": 0.289536,
+      "Findings: recovered | high": 0.32583,
+      "Measurements: spread kept": 0.024393
+    }
+  },
+  "treatment_gains": {
+    "KNN, neighbours vote": {
+      "Error reduced, % | gain": 6.139719,
+      "Error reduced, % | low": 4.69341,
+      "Error reduced, % | high": 7.726588,
+      "More findings, points | gain": 8.516089,
+      "More findings, points | low": 6.629773,
+      "More findings, points | high": 10.464757
+    },
+    "KNN, votes, measurements not scaled": {
+      "Error reduced, % | gain": 3.589495,
+      "Error reduced, % | low": 2.445315,
+      "Error reduced, % | high": 4.768636,
+      "More findings, points | gain": 3.123444,
+      "More findings, points | low": 1.779569,
+      "More findings, points | high": 4.556575
+    },
+    "KNN, codes in clinical order averaged": {
+      "Error reduced, % | gain": 6.000947,
+      "Error reduced, % | low": 4.432356,
+      "Error reduced, % | high": 7.645286,
+      "More findings, points | gain": 2.282329,
+      "More findings, points | low": 0.157408,
+      "More findings, points | high": 4.382058
+    },
+    "KNN, codes averaged": {
+      "Error reduced, % | gain": 6.229457,
+      "Error reduced, % | low": 4.693173,
+      "Error reduced, % | high": 7.863068,
+      "More findings, points | gain": -2.296227,
+      "More findings, points | low": -4.462828,
+      "More findings, points | high": -0.211868
+    },
+    "Mean of the codes": {
+      "Error reduced, % | gain": 0.0,
+      "Error reduced, % | low": 0.0,
+      "Error reduced, % | high": 0.0,
+      "More findings, points | gain": -13.186358,
+      "More findings, points | low": -15.269307,
+      "More findings, points | high": -11.068086
+    }
+  },
+  "neighbours": {
+    "1": {
+      "Measurements: error | score": 1.328478,
+      "Measurements: error | low": 1.276585,
+      "Measurements: error | high": 1.375683,
+      "Findings: recovered | score": 0.438569,
+      "Findings: recovered | low": 0.423421,
+      "Findings: recovered | high": 0.453496,
+      "Measurements: spread kept": 1.000237
+    },
+    "2": {
+      "Measurements: error | score": 1.133174,
+      "Measurements: error | low": 1.083586,
+      "Measurements: error | high": 1.179899,
+      "Findings: recovered | score": 0.45689,
+      "Findings: recovered | low": 0.441695,
+      "Findings: recovered | high": 0.471826,
+      "Measurements: spread kept": 0.732642
+    },
+    "3": {
+      "Measurements: error | score": 1.064339,
+      "Measurements: error | low": 1.013329,
+      "Measurements: error | high": 1.11192,
+      "Findings: recovered | score": 0.471226,
+      "Findings: recovered | low": 0.454961,
+      "Findings: recovered | high": 0.487104,
+      "Measurements: spread kept": 0.619859
+    },
+    "5": {
+      "Measurements: error | score": 1.001346,
+      "Measurements: error | low": 0.947909,
+      "Measurements: error | high": 1.049421,
+      "Findings: recovered | score": 0.49064,
+      "Findings: recovered | low": 0.475054,
+      "Findings: recovered | high": 0.506366,
+      "Measurements: spread kept": 0.501206
+    },
+    "10": {
+      "Measurements: error | score": 0.956849,
+      "Measurements: error | low": 0.905383,
+      "Measurements: error | high": 1.006611,
+      "Findings: recovered | score": 0.514771,
+      "Findings: recovered | low": 0.498678,
+      "Findings: recovered | high": 0.531342,
+      "Measurements: spread kept": 0.388563
+    },
+    "20": {
+      "Measurements: error | score": 0.94157,
+      "Measurements: error | low": 0.889477,
+      "Measurements: error | high": 0.993628,
+      "Findings: recovered | score": 0.524436,
+      "Findings: recovered | low": 0.508536,
+      "Findings: recovered | high": 0.541402,
+      "Measurements: spread kept": 0.310377
+    },
+    "40": {
+      "Measurements: error | score": 0.938908,
+      "Measurements: error | low": 0.885659,
+      "Measurements: error | high": 0.993412,
+      "Findings: recovered | score": 0.524598,
+      "Findings: recovered | low": 0.507589,
+      "Findings: recovered | high": 0.541949,
+      "Measurements: spread kept": 0.252386
+    },
+    "80": {
+      "Measurements: error | score": 0.943227,
+      "Measurements: error | low": 0.890081,
+      "Measurements: error | high": 0.996726,
+      "Findings: recovered | score": 0.516184,
+      "Findings: recovered | low": 0.498883,
+      "Findings: recovered | high": 0.534002,
+      "Measurements: spread kept": 0.192501
+    }
+  },
+  "neighbour_gains": {
+    "1": {
+      "Error reduced, % | gain": -32.4292,
+      "Error reduced, % | low": -37.833951,
+      "Error reduced, % | high": -27.471375,
+      "More findings, points | gain": -0.070631,
+      "More findings, points | low": -2.080468,
+      "More findings, points | high": 1.903432
+    },
+    "2": {
+      "Error reduced, % | gain": -12.960323,
+      "Error reduced, % | low": -16.600662,
+      "Error reduced, % | high": -9.597013,
+      "More findings, points | gain": 1.761417,
+      "More findings, points | low": -0.220866,
+      "More findings, points | high": 3.620429
+    },
+    "3": {
+      "Error reduced, % | gain": -6.098537,
+      "Error reduced, % | low": -9.11586,
+      "Error reduced, % | high": -3.229296,
+      "More findings, points | gain": 3.195039,
+      "More findings, points | low": 1.205165,
+      "More findings, points | high": 5.195245
+    },
+    "5": {
+      "Error reduced, % | gain": 0.180934,
+      "Error reduced, % | low": -2.326289,
+      "Error reduced, % | high": 2.565333,
+      "More findings, points | gain": 5.136402,
+      "More findings, points | low": 3.146983,
+      "More findings, points | high": 7.146446
+    },
+    "10": {
+      "Error reduced, % | gain": 4.61657,
+      "Error reduced, % | low": 2.709088,
+      "Error reduced, % | high": 6.528962,
+      "More findings, points | gain": 7.54957,
+      "More findings, points | low": 5.573283,
+      "More findings, points | high": 9.523373
+    },
+    "20": {
+      "Error reduced, % | gain": 6.139719,
+      "Error reduced, % | low": 4.69341,
+      "Error reduced, % | high": 7.726588,
+      "More findings, points | gain": 8.516089,
+      "More findings, points | low": 6.629773,
+      "More findings, points | high": 10.464757
+    },
+    "40": {
+      "Error reduced, % | gain": 6.405002,
+      "Error reduced, % | low": 5.132436,
+      "Error reduced, % | high": 7.806729,
+      "More findings, points | gain": 8.532218,
+      "More findings, points | low": 6.745852,
+      "More findings, points | high": 10.432619
+    },
+    "80": {
+      "Error reduced, % | gain": 5.974473,
+      "Error reduced, % | low": 4.93098,
+      "Error reduced, % | high": 7.083733,
+      "More findings, points | gain": 7.690874,
+      "More findings, points | low": 6.139197,
+      "More findings, points | high": 9.278847
+    }
+  },
+  "iterative_column_by_column": {
+    "IterativeImputer, column by column": {
+      "Measurements: error | score": 0.930158,
+      "Measurements: error | low": 0.875164,
+      "Measurements: error | high": 0.982596,
+      "Findings: recovered | score": 0.43729,
+      "Findings: recovered | low": 0.42001,
+      "Findings: recovered | high": 0.454605,
+      "Measurements: spread kept": 0.407625
+    },
+    "The same two rounds: Mean / most frequent": {
+      "Measurements: error | score": 1.00245,
+      "Measurements: error | low": 0.949362,
+      "Measurements: error | high": 1.056447,
+      "Findings: recovered | score": 0.439091,
+      "Findings: recovered | low": 0.422092,
+      "Findings: recovered | high": 0.45672,
+      "Measurements: spread kept": 0.024393
+    }
+  },
+  "recovery": {
+    "Mean / most frequent": {
+      "Measurements: error | score": 1.003161,
+      "Measurements: error | low": 0.950213,
+      "Measurements: error | high": 1.05666,
+      "Findings: recovered | score": 0.439275,
+      "Findings: recovered | low": 0.42238,
+      "Findings: recovered | high": 0.456039,
+      "Measurements: spread kept": 0.024393
+    },
+    "KNN, k = 5": {
+      "Measurements: error | score": 1.001346,
+      "Measurements: error | low": 0.947909,
+      "Measurements: error | high": 1.049421,
+      "Findings: recovered | score": 0.49064,
+      "Findings: recovered | low": 0.475054,
+      "Findings: recovered | high": 0.506366,
+      "Measurements: spread kept": 0.501206
+    },
+    "KNN, k = 20": {
+      "Measurements: error | score": 0.94157,
+      "Measurements: error | low": 0.889477,
+      "Measurements: error | high": 0.993628,
+      "Findings: recovered | score": 0.524436,
+      "Findings: recovered | low": 0.508536,
+      "Findings: recovered | high": 0.541402,
+      "Measurements: spread kept": 0.310377
+    },
+    "Chained regression": {
+      "Measurements: error | score": 0.920977,
+      "Measurements: error | low": 0.868055,
+      "Measurements: error | high": 0.9717,
+      "Findings: recovered | score": 0.527313,
+      "Findings: recovered | low": 0.509789,
+      "Findings: recovered | high": 0.545519,
+      "Measurements: spread kept": 0.346132
+    }
+  },
+  "recovery_gains": {
+    "KNN, k = 5": {
+      "Error reduced, % | gain": 0.180934,
+      "Error reduced, % | low": -2.326289,
+      "Error reduced, % | high": 2.565333,
+      "More findings, points | gain": 5.136402,
+      "More findings, points | low": 3.146983,
+      "More findings, points | high": 7.146446
+    },
+    "KNN, k = 20": {
+      "Error reduced, % | gain": 6.139719,
+      "Error reduced, % | low": 4.69341,
+      "Error reduced, % | high": 7.726588,
+      "More findings, points | gain": 8.516089,
+      "More findings, points | low": 6.629773,
+      "More findings, points | high": 10.464757
+    },
+    "Chained regression": {
+      "Error reduced, % | gain": 8.192483,
+      "Error reduced, % | low": 6.340243,
+      "Error reduced, % | high": 10.086701,
+      "More findings, points | gain": 8.803766,
+      "More findings, points | low": 6.831941,
+      "More findings, points | high": 10.81347
+    }
+  },
+  "chained_against_knn": {
+    "Error reduced, % | gain": 2.187042,
+    "Error reduced, % | low": 0.977651,
+    "Error reduced, % | high": 3.309212,
+    "More findings, points | gain": 0.287677,
+    "More findings, points | low": -0.633131,
+    "More findings, points | high": 1.205901
+  },
+  "columns": {
+    "KNN, k = 20": {
+      "rectal_temperature": {
+        "gain": 1.591681,
+        "low": -0.995974,
+        "high": 4.289659
+      },
+      "pulse": {
+        "gain": 19.832251,
+        "low": 15.422162,
+        "high": 24.705654
+      },
+      "respiratory_rate": {
+        "gain": 4.114794,
+        "low": 0.726132,
+        "high": 7.647681
+      },
+      "extremities": {
+        "gain": 4.607143,
+        "low": -1.389072,
+        "high": 10.491862
+      },
+      "peripheral_pulse": {
+        "gain": 22.59542,
+        "low": 16.627103,
+        "high": 28.636478
+      },
+      "mucous_membranes": {
+        "gain": 9.763514,
+        "low": 6.245633,
+        "high": 13.344979
+      },
+      "capillary_refill": {
+        "gain": 8.721311,
+        "low": 4.466475,
+        "high": 13.145957
+      },
+      "pain": {
+        "gain": 12.624113,
+        "low": 7.619385,
+        "high": 17.745545
+      },
+      "peristalsis": {
+        "gain": 7.823129,
+        "low": 1.9225,
+        "high": 13.574642
+      },
+      "abdominal_distension": {
+        "gain": 9.678571,
+        "low": 4.392191,
+        "high": 15.052031
+      },
+      "nasogastric_tube": {
+        "gain": -3.027523,
+        "low": -7.880316,
+        "high": 1.909141
+      },
+      "nasogastric_reflux": {
+        "gain": 0.645161,
+        "low": -1.388977,
+        "high": 2.819473
+      },
+      "reflux_ph": {
+        "gain": -1.707272,
+        "low": -4.208447,
+        "high": 0.43678
+      },
+      "rectal_examination": {
+        "gain": 9.095023,
+        "low": 3.265195,
+        "high": 15.111268
+      },
+      "abdomen": {
+        "gain": 2.753623,
+        "low": -1.608681,
+        "high": 6.87233
+      },
+      "packed_cell_volume": {
+        "gain": 17.858911,
+        "low": 13.910101,
+        "high": 22.121365
+      },
+      "total_protein": {
+        "gain": 4.168915,
+        "low": 1.57673,
+        "high": 6.397866
+      },
+      "abdominal_fluid": {
+        "gain": 16.91358,
+        "low": 8.381169,
+        "high": 25.000767
+      },
+      "abdominal_fluid_protein": {
+        "gain": -2.806081,
+        "low": -4.838555,
+        "high": -0.290559
+      }
+    },
+    "Chained regression": {
+      "rectal_temperature": {
+        "gain": 1.905682,
+        "low": -0.602408,
+        "high": 4.589801
+      },
+      "pulse": {
+        "gain": 21.060292,
+        "low": 16.27188,
+        "high": 25.829092
+      },
+      "respiratory_rate": {
+        "gain": 8.599948,
+        "low": 3.462693,
+        "high": 13.397342
+      },
+      "extremities": {
+        "gain": 6.178571,
+        "low": 0.330646,
+        "high": 11.898872
+      },
+      "peripheral_pulse": {
+        "gain": 22.366412,
+        "low": 15.819491,
+        "high": 28.693872
+      },
+      "mucous_membranes": {
+        "gain": 8.581081,
+        "low": 4.657475,
+        "high": 12.762238
+      },
+      "capillary_refill": {
+        "gain": 7.639344,
+        "low": 2.894716,
+        "high": 12.361704
+      },
+      "pain": {
+        "gain": 14.219858,
+        "low": 9.287165,
+        "high": 19.182067
+      },
+      "peristalsis": {
+        "gain": 7.755102,
+        "low": 2.17211,
+        "high": 13.443765
+      },
+      "abdominal_distension": {
+        "gain": 12.071429,
+        "low": 6.609528,
+        "high": 17.633206
+      },
+      "nasogastric_tube": {
+        "gain": -2.889908,
+        "low": -6.74219,
+        "high": 0.917537
+      },
+      "nasogastric_reflux": {
+        "gain": 1.105991,
+        "low": -2.133571,
+        "high": 4.200913
+      },
+      "reflux_ph": {
+        "gain": -1.593583,
+        "low": -3.735489,
+        "high": 0.328486
+      },
+      "rectal_examination": {
+        "gain": 11.674208,
+        "low": 5.686897,
+        "high": 17.5
+      },
+      "abdomen": {
+        "gain": 3.671498,
+        "low": -0.365519,
+        "high": 7.681902
+      },
+      "packed_cell_volume": {
+        "gain": 22.372047,
+        "low": 17.618931,
+        "high": 26.864798
+      },
+      "total_protein": {
+        "gain": 6.148064,
+        "low": 2.275655,
+        "high": 9.424163
+      },
+      "abdominal_fluid": {
+        "gain": 13.271605,
+        "low": 4.312472,
+        "high": 21.444646
+      },
+      "abdominal_fluid_protein": {
+        "gain": -1.054693,
+        "low": -3.667333,
+        "high": 1.795347
+      }
+    }
+  },
+  "realistic_gains": {
+    "KNN, k = 5": {
+      "Error reduced, % | gain": -1.491037,
+      "Error reduced, % | low": -4.223757,
+      "Error reduced, % | high": 1.24563,
+      "More findings, points | gain": 2.499833,
+      "More findings, points | low": 0.138121,
+      "More findings, points | high": 4.853313
+    },
+    "KNN, k = 20": {
+      "Error reduced, % | gain": 4.374825,
+      "Error reduced, % | low": 2.645808,
+      "Error reduced, % | high": 6.152819,
+      "More findings, points | gain": 6.390313,
+      "More findings, points | low": 4.247339,
+      "More findings, points | high": 8.617116
+    },
+    "Chained regression": {
+      "Error reduced, % | gain": 5.02616,
+      "Error reduced, % | low": 3.464643,
+      "Error reduced, % | high": 6.753151,
+      "More findings, points | gain": 7.313488,
+      "More findings, points | low": 5.341576,
+      "More findings, points | high": 9.338402
+    }
+  },
+  "prediction": {
+    "Logistic regression | Mean / most frequent": {
+      "ROC AUC": 0.806578,
+      "sd of folds": 0.046523,
+      "Accuracy": 0.743001
+    },
+    "Logistic regression | KNN, k = 5": {
+      "ROC AUC": 0.808704,
+      "sd of folds": 0.047569,
+      "Accuracy": 0.753461
+    },
+    "Logistic regression | KNN, k = 20": {
+      "ROC AUC": 0.810459,
+      "sd of folds": 0.046463,
+      "Accuracy": 0.750541
+    },
+    "Logistic regression | Chained regression": {
+      "ROC AUC": 0.806667,
+      "sd of folds": 0.048944,
+      "Accuracy": 0.749962
+    },
+    "Random forest | Mean / most frequent": {
+      "ROC AUC": 0.803892,
+      "sd of folds": 0.044893,
+      "Accuracy": 0.726714
+    },
+    "Random forest | KNN, k = 5": {
+      "ROC AUC": 0.802357,
+      "sd of folds": 0.052579,
+      "Accuracy": 0.747046
+    },
+    "Random forest | KNN, k = 20": {
+      "ROC AUC": 0.810669,
+      "sd of folds": 0.050497,
+      "Accuracy": 0.743866
+    },
+    "Random forest | Chained regression": {
+      "ROC AUC": 0.804955,
+      "sd of folds": 0.050676,
+      "Accuracy": 0.7424
+    },
+    "Random forest | Gaps left in": {
+      "ROC AUC": 0.80374,
+      "sd of folds": 0.046906,
+      "Accuracy": 0.732549
+    },
+    "Gradient boosting | Gaps left in": {
+      "ROC AUC": 0.795585,
+      "sd of folds": 0.047529,
+      "Accuracy": 0.72939
+    },
+    "Logistic regression | Only the gaps": {
+      "ROC AUC": 0.58787,
+      "sd of folds": 0.046915,
+      "Accuracy": 0.617783
+    },
+    "Baseline | Share that lived": {
+      "ROC AUC": 0.5,
+      "sd of folds": 0.0,
+      "Accuracy": 0.625021
+    }
+  },
+  "paired_differences": {
+    "Logistic regression | KNN, k = 5": {
+      "difference": 0.002126,
+      "low": -0.014215,
+      "high": 0.018467
+    },
+    "Logistic regression | KNN, k = 20": {
+      "difference": 0.003881,
+      "low": -0.00785,
+      "high": 0.015612
+    },
+    "Logistic regression | Chained regression": {
+      "difference": 8.9e-05,
+      "low": -0.010785,
+      "high": 0.010964
+    },
+    "Random forest | KNN, k = 5": {
+      "difference": -0.001535,
+      "low": -0.029268,
+      "high": 0.026198
+    },
+    "Random forest | KNN, k = 20": {
+      "difference": 0.006778,
+      "low": -0.019055,
+      "high": 0.03261
+    },
+    "Random forest | Chained regression": {
+      "difference": 0.001063,
+      "low": -0.021724,
+      "high": 0.023851
+    },
+    "Random forest | Gaps left in": {
+      "difference": -0.000152,
+      "low": -0.012069,
+      "high": 0.011766
+    }
+  },
+  "paired_accuracy": {
+    "Logistic regression | KNN, k = 5": {
+      "difference": 0.01046,
+      "low": -0.013877,
+      "high": 0.034797
+    },
+    "Logistic regression | KNN, k = 20": {
+      "difference": 0.00754,
+      "low": -0.01545,
+      "high": 0.030531
+    },
+    "Logistic regression | Chained regression": {
+      "difference": 0.006961,
+      "low": -0.011758,
+      "high": 0.02568
+    },
+    "Random forest | KNN, k = 5": {
+      "difference": 0.020332,
+      "low": -0.017812,
+      "high": 0.058477
+    },
+    "Random forest | KNN, k = 20": {
+      "difference": 0.017153,
+      "low": -0.023775,
+      "high": 0.05808
+    },
+    "Random forest | Chained regression": {
+      "difference": 0.015686,
+      "low": -0.019088,
+      "high": 0.050461
+    },
+    "Random forest | Gaps left in": {
+      "difference": 0.005835,
+      "low": -0.022239,
+      "high": 0.03391
+    }
+  },
+  "weak_penalty": {
+    "mean": 0.783532,
+    "knn": 0.784023,
+    "difference": [
+      0.000491,
+      -0.013812,
+      0.014794
+    ]
+  },
+  "gap_indicators": {
+    "roc_auc": 0.79383,
+    "difference": [
+      -0.016629,
+      -0.037754,
+      0.004496
+    ]
+  },
+  "only_the_gaps": [
+    0.58787,
+    0.538384,
+    0.637356
+  ],
+  "known_in_retrospect": {
+    "roc_auc": 0.83696,
+    "difference": [
+      0.026501,
+      0.010542,
+      0.04246
+    ]
+  }
+}
